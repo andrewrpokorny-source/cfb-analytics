@@ -2,11 +2,11 @@
  "season": 2026,
  "weeks": [
   1,
-  14
+  15
  ],
- "built_at": "2026-12-06T21:02:15+00:00",
+ "built_at": "2026-12-10T03:55:07+00:00",
  "fbs_teams": 138,
- "games": 901,
+ "games": 902,
  "final_games": 901,
  "stats": {
   "power": {
